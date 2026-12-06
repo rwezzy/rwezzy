@@ -1,10 +1,10 @@
 ### Keith Rwezahura (Kama)
 
-I'm a Computer Engineering student at NJIT, in the Albert Dorman Honors College, and I graduate in December 2028. I grew up in Kampala, Uganda.
+I am a Computer Engineering student at NJIT, in the Albert Dorman Honors College, and I graduate in December 2028. I am from Kampala, Uganda.
 
-I'm most interested in robotics and embedded systems, especially when they help people do something they otherwise couldn't. Gaze Arm is a good example: someone who can't use their hands can pick up a cup just by looking at it.
+I am most interested in robotics and embedded systems, particularly for people with disabilities. Gaze Arm, for example, is a robot arm for people who cannot use their hands. They look at an object and the arm picks it up.
 
-**What I'm working on now:** gaze estimation research at NJIT. We're trying to tell where someone is looking using only a webcam, with a Tobii eye tracker for ground truth. On 10 participants the model had never seen, I got the error down from 3.62° to 2.48°. Most of that came from finding that the camera and the eye tracker were about 0.45 seconds out of sync, then rebuilding the labels. This semester I'm also taking Microprocessors, Electronics and Circuits II.
+I am currently doing gaze estimation research at NJIT, and taking Microprocessors, Electronic Circuits and Circuits & Systems II.
 
 | Project | What it does | Built with |
 |---|---|---|
@@ -13,4 +13,4 @@ I'm most interested in robotics and embedded systems, especially when they help 
 | [**ZoneLogic**](https://github.com/rwezzy/ZoneLogic-Tripwire) | You draw zones on a video and set rules like "person AND car in the crosswalk." When a rule is broken, it logs the time with a clip and a screenshot. I built it alone in one day. | FastAPI, SQLite, pytest |
 | **OmniRing** | A ring that recognizes hand gestures from its motion sensor, with the classifier running on the chip itself. Still in progress. | nRF52840, Edge Impulse, C++ |
 
-You can find more on my site, **[rwezzy.github.io](https://rwezzy.github.io)**, or on [LinkedIn](https://www.linkedin.com/in/keith-rwezahura). I'm looking for Summer 2027 internships in robotics, embedded systems and hardware.
+You can find more on my site, **[rwezzy.github.io](https://rwezzy.github.io)**, or on [LinkedIn](https://www.linkedin.com/in/keith-rwezahura). I am looking for Summer 2027 internships in robotics, embedded systems and hardware.
